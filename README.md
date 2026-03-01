@@ -31,7 +31,7 @@ To analyze sales performance across states, cities, food categories, and time pe
 - Conditional Formatting
 
 ## 📷 Dashboard Preview
-![Dashboard Preview](dashboard.png)
+![Dashboard Preview](https://github.com/vishalydv-data/Swiggy-Sales-Dashboard-Excel/blob/main/swiggy%20screenshot.PNG)
 
 ## 👨‍💻 Author
 Vishal Yadav
